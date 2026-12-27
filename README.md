@@ -32,7 +32,6 @@ I'm a **backend developer in training** and a **Computer Science student at Unis
   <img src="assets/icons/html5.svg" width="40" height="40" alt="HTML5" title="HTML5" />&nbsp;
   <img src="assets/icons/css3.svg" width="40" height="40" alt="CSS3" title="CSS3" />&nbsp;
   <img src="assets/icons/python.svg" width="40" height="40" alt="Python" title="Python" />&nbsp;
-  <img src="assets/icons/flask.svg" width="40" height="40" alt="Flask" title="Flask" />&nbsp;
   <img src="assets/icons/git.svg" width="40" height="40" alt="Git" title="Git" />&nbsp;
 </p>
 
