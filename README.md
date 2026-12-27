@@ -12,10 +12,10 @@ I'm a **backend developer in training** and a **Computer Science student at Unis
 - 🌱 **Currently learning:** embeddings and RAG, to apply in my next project.
 
 <p>
-  <a href="https://jornada-biblica-front.vercel.app"><img src="assets/selo-jornada.svg" height="26" alt="Play Jornada Bíblica" /></a>
-  <a href="https://poker-da-galera.onrender.com"><img src="assets/selo-poker.svg" height="26" alt="Play Poker da Galera" /></a>
-  <a href="https://jornada-biblica-api.onrender.com/api-docs/"><img src="assets/selo-api.svg" height="26" alt="View the API on Swagger" /></a>
-  <img src="assets/selo-vagas.svg" height="26" alt="Backend: open to work" />
+  <a href="https://jornada-biblica-front.vercel.app"><img src="assets/badge-jornada.svg" height="26" alt="Play Jornada Bíblica" /></a>
+  <a href="https://poker-da-galera.onrender.com"><img src="assets/badge-poker.svg" height="26" alt="Play Poker da Galera" /></a>
+  <a href="https://jornada-biblica-api.onrender.com/api-docs/"><img src="assets/badge-api.svg" height="26" alt="View the API on Swagger" /></a>
+  <img src="assets/badge-open-to-work.svg" height="26" alt="Backend: open to work" />
 </p>
 
 ---
