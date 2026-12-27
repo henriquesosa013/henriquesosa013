@@ -36,13 +36,6 @@ I'm a **backend developer in training** and a **Computer Science student at Unis
   <img src="assets/icons/git.svg" width="40" height="40" alt="Git" title="Git" />&nbsp;
 </p>
 
-### 📊 Estatísticas
-
-<p>
-  <img src="assets/estatisticas.svg" width="54%" alt="Estatísticas do GitHub do Henrique" />
-  <img src="assets/linguagens.svg" width="44.4%" alt="Linguagens mais usadas" />
-</p>
-
 ### 🚀 Projetos
 
 | Projeto | O que é | Feito com |
