@@ -5,10 +5,10 @@
 Me chamo Henrique Sousa, tenho 20 anos e sou de Santos (SP). Curso Ciências da Computação na Unisantos e desenvolvo APIs e jogos multiplayer com Node.js. Estou em busca de estágio ou de uma vaga trainee/júnior em backend. Fora do código, estou no mar surfando 🏄
 
 <p>
-  <a href="https://jornada-biblica-front.vercel.app"><img src="assets/selo-jornada.svg" height="28" alt="Jogar Jornada Bíblica" /></a>
-  <a href="https://poker-da-galera.onrender.com"><img src="assets/selo-poker.svg" height="28" alt="Jogar Poker da Galera" /></a>
-  <a href="https://jornada-biblica-api.onrender.com/api-docs/"><img src="assets/selo-api.svg" height="28" alt="Ver a API no Swagger" /></a>
-  <img src="assets/selo-vagas.svg" height="28" alt="Backend: aberto a vagas" />
+  <a href="https://jornada-biblica-front.vercel.app"><img src="assets/selo-jornada.svg" height="26" alt="Jogar Jornada Bíblica" /></a>
+  <a href="https://poker-da-galera.onrender.com"><img src="assets/selo-poker.svg" height="26" alt="Jogar Poker da Galera" /></a>
+  <a href="https://jornada-biblica-api.onrender.com/api-docs/"><img src="assets/selo-api.svg" height="26" alt="Ver a API no Swagger" /></a>
+  <img src="assets/selo-vagas.svg" height="26" alt="Backend: aberto a vagas" />
 </p>
 
 ---
@@ -35,8 +35,8 @@ Me chamo Henrique Sousa, tenho 20 anos e sou de Santos (SP). Curso Ciências da 
 ### 📊 Estatísticas
 
 <p>
-  <img src="assets/estatisticas.svg" height="190" alt="Estatísticas do GitHub do Henrique" />
-  <img src="assets/linguagens.svg" height="190" alt="Linguagens mais usadas" />
+  <img src="assets/estatisticas.svg" width="54%" alt="Estatísticas do GitHub do Henrique" />
+  <img src="assets/linguagens.svg" width="44.4%" alt="Linguagens mais usadas" />
 </p>
 
 ### 🚀 Projetos
