@@ -1,6 +1,6 @@
 # 👨‍💻 Henrique Sousa
 
-**`Desenvolvedor Backend`**
+**`Backend Developer`**
 
 ### 👨‍💻 About me
 
@@ -12,15 +12,15 @@ I'm a **backend developer in training** and a **Computer Science student at Unis
 - 🌱 **Currently learning:** embeddings and RAG, to apply in my next project.
 
 <p>
-  <a href="https://jornada-biblica-front.vercel.app"><img src="assets/selo-jornada.svg" height="26" alt="Jogar Jornada Bíblica" /></a>
-  <a href="https://poker-da-galera.onrender.com"><img src="assets/selo-poker.svg" height="26" alt="Jogar Poker da Galera" /></a>
-  <a href="https://jornada-biblica-api.onrender.com/api-docs/"><img src="assets/selo-api.svg" height="26" alt="Ver a API no Swagger" /></a>
-  <img src="assets/selo-vagas.svg" height="26" alt="Backend: aberto a vagas" />
+  <a href="https://jornada-biblica-front.vercel.app"><img src="assets/selo-jornada.svg" height="26" alt="Play Jornada Bíblica" /></a>
+  <a href="https://poker-da-galera.onrender.com"><img src="assets/selo-poker.svg" height="26" alt="Play Poker da Galera" /></a>
+  <a href="https://jornada-biblica-api.onrender.com/api-docs/"><img src="assets/selo-api.svg" height="26" alt="View the API on Swagger" /></a>
+  <img src="assets/selo-vagas.svg" height="26" alt="Backend: open to work" />
 </p>
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### 🤖 Languages and Technologies
 
 <p>
   <img src="assets/icons/javascript.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />&nbsp;
@@ -35,12 +35,12 @@ I'm a **backend developer in training** and a **Computer Science student at Unis
   <img src="assets/icons/git.svg" width="40" height="40" alt="Git" title="Git" />&nbsp;
 </p>
 
-### 🚀 Projetos
+### 🚀 Projects
 
-| Projeto | O que é | Feito com |
+| Project | What it is | Built with |
 | --- | --- | --- |
-| 📖 **Jornada Bíblica** ([API](https://github.com/henriquesosa013/jornada-biblica-api) · [site](https://github.com/henriquesosa013/jornada-biblica-front)) | Jogo de perguntas com ranking, batalhas entre amigos e feed. O site foi feito com ajuda de IA | Node.js, Express, MongoDB |
-| 🃏 **[Poker da Galera](https://github.com/henriquesosa013/poker-da-galera)** | Texas Hold'em multiplayer em tempo real, com 133 testes. Projeto feito com IA, usando Claude Code e AI-DLC | IA, Node.js, MongoDB |
-| 🏋️ **[App de Treino](https://github.com/henriquesosa013/app-treino-poo)** | App de academia para a disciplina de Orientação a Objetos | Python, Tkinter |
+| 📖 **Jornada Bíblica** ([API](https://github.com/henriquesosa013/jornada-biblica-api) · [website](https://github.com/henriquesosa013/jornada-biblica-front)) | Quiz game with rankings, battles between friends and a feed. The website was built with the help of AI | Node.js, Express, MongoDB |
+| 🃏 **[Poker da Galera](https://github.com/henriquesosa013/poker-da-galera)** | Real-time multiplayer Texas Hold'em, with 133 tests. Built with AI, using Claude Code and AI-DLC | AI, Node.js, MongoDB |
+| 🏋️ **[App de Treino](https://github.com/henriquesosa013/app-treino-poo)** | Gym workout app built for my Object-Oriented Programming class | Python, Tkinter |
 
-<sub>⏳ O Poker e a API usam o plano gratuito do Render: o primeiro acesso pode demorar um pouco.</sub>
+<sub>⏳ Poker da Galera and the API run on Render's free plan, so the first visit may take a moment to load.</sub>
