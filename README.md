@@ -2,7 +2,14 @@
 
 **`Desenvolvedor Backend`**
 
-Me chamo Henrique Sousa, tenho 20 anos e sou de Santos (SP). Curso Ciências da Computação na Unisantos e desenvolvo APIs com Node.js, Express e MongoDB. Estou em busca de estágio ou de uma vaga trainee/júnior em backend. Fora do código, estou no mar surfando 🏄
+### 👨‍💻 About me
+
+I'm a **backend developer in training** and a **Computer Science student at Unisantos**, in Santos, Brazil. I like building APIs that are organized, tested and actually running in production. I'm currently looking for an **internship or a trainee/junior backend position**.
+
+- ⚙️ **Backend:** I build REST APIs with Node.js, Express and MongoDB (Mongoose), with JWT authentication, file uploads and Swagger documentation.
+- 📖 **Main project:** the API for Jornada Bíblica, a game with Bible reading, quizzes, rankings and battles, tested with Jest and deployed on Render.
+- 🤖 **AI in development:** I use Claude Code and the AI-DLC workflow to bring projects to life, such as Poker da Galera, an online multiplayer game.
+- 🌱 **Currently learning:** embeddings and RAG, to apply in my next project.
 
 <p>
   <a href="https://jornada-biblica-front.vercel.app"><img src="assets/selo-jornada.svg" height="26" alt="Jogar Jornada Bíblica" /></a>
