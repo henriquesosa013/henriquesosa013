@@ -47,10 +47,6 @@ I'm a **backend developer in training** and a **Computer Science student at Unis
 | 🤖 **AI-assisted development** | Claude Code, MCP, skills, AI-DLC |
 | 🧩 **Fundamentals** | Object-oriented programming in Python, Git and GitHub |
 
-### 🎓 Courses
-
-**Claude Academy (Anthropic):** Claude 101 · Claude Code 101 · Claude Platform 101 · Introduction to Claude Cowork · Introduction to agent skills
-
 ### 🚀 Projects
 
 | Project | What it is | Built with |
