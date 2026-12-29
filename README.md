@@ -7,9 +7,10 @@
 I'm a **backend developer in training** and a **Computer Science student at Unisantos**, in Santos, Brazil. I like building APIs that are organized, tested and actually running in production. I'm currently looking for an **internship or a trainee/junior backend position**.
 
 - ⚙️ **Backend:** I build REST APIs with Node.js, Express and MongoDB (Mongoose), with JWT authentication, file uploads and Swagger documentation.
-- 📖 **Main project:** the API for Jornada Bíblica, a game with Bible reading, quizzes, rankings and battles, tested with Jest and deployed on Render.
+- 🍹 **Main project:** Recomendador de Bebidas, an API that suggests drinks from the feeling you describe, using embeddings and RAG with models that run locally on Ollama.
+- 📖 **In production:** the API for Jornada Bíblica, a game with Bible reading, quizzes, rankings and battles, tested with Jest and deployed on Render.
 - 🤖 **AI in development:** I use Claude Code and the AI-DLC workflow to bring projects to life, such as Poker da Galera, an online multiplayer game.
-- 🌱 **Currently learning:** embeddings and RAG, to apply in my next project.
+- 🌱 **Currently learning:** going deeper into embeddings and RAG. Next step: a vector database.
 
 <p>
   <a href="https://jornada-biblica-front.vercel.app"><img src="assets/badge-jornada.svg" height="26" alt="Play Jornada Bíblica" /></a>
@@ -35,10 +36,26 @@ I'm a **backend developer in training** and a **Computer Science student at Unis
   <img src="assets/icons/git.svg" width="40" height="40" alt="Git" title="Git" />&nbsp;
 </p>
 
+### 🧠 Skills
+
+| Area | What I've put into practice |
+| --- | --- |
+| ⚙️ **APIs** | REST with Node.js and Express, JWT authentication, file uploads, Swagger documentation |
+| 🍃 **Database** | MongoDB with Mongoose (NoSQL) |
+| 🔎 **Applied AI** | Embeddings, semantic search with cosine similarity, RAG, local LLMs with Ollama |
+| 🧪 **Testing** | Unit and API tests with Jest and the Node.js test runner |
+| 🤖 **AI-assisted development** | Claude Code, MCP, skills, AI-DLC |
+| 🧩 **Fundamentals** | Object-oriented programming in Python, Git and GitHub |
+
+### 🎓 Courses
+
+**Claude Academy (Anthropic):** Claude 101 · Claude Code 101 · Claude Platform 101 · Introduction to Claude Cowork · Introduction to agent skills
+
 ### 🚀 Projects
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| 🍹 **Recomendador de Bebidas** | Describe a feeling and get three matching drinks, with the reason and the recipe. Semantic search over 296 drinks, with 93 tests. Built with the help of AI | Node.js, Express, Ollama, embeddings, RAG |
 | 📖 **Jornada Bíblica** ([API](https://github.com/henriquesosa013/jornada-biblica-api) · [website](https://github.com/henriquesosa013/jornada-biblica-front)) | Quiz game with rankings, battles between friends and a feed. The website was built with the help of AI | Node.js, Express, MongoDB |
 | 🃏 **[Poker da Galera](https://github.com/henriquesosa013/poker-da-galera)** | Real-time multiplayer Texas Hold'em, with 133 tests. Built with AI, using Claude Code and AI-DLC | AI, Node.js, MongoDB |
 | 🏋️ **[App de Treino](https://github.com/henriquesosa013/app-treino-poo)** | Gym workout app built for my Object-Oriented Programming class | Python, Tkinter |
